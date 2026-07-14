@@ -1,0 +1,6 @@
+{
+  "name": "Society Management Portal",
+  "description": "An interactive residential portal for raising complaints, managing notices, and tracking society members.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
